@@ -64,9 +64,6 @@ The ecosystem is under active development. The current priority is validation of
 
 The **lncRna Project** GitHub Project serves as the shared space for coordinating development, testing, research tasks and feedback.
 
-## Collaboration
-
-Scientific collaboration, methodological discussion, reproducibility testing and constructive feedback are welcome. Please use the Issues section of the relevant repository for technical reports and suggestions, where available.
 
 ---
 
