@@ -14,7 +14,11 @@ lncRna Universe is a research initiative focused on understanding long non-codin
 - Explore transcript diversity and splice-site architecture across species.
 - Develop reproducible, interoperable computational workflows.
 
-## Project ecosystem
+## Project ecosystem — General overview
+
+![lncRna Universe — research ecosystem](assets/ecosystem.svg)
+
+## General workflow
 
 ```mermaid
 flowchart TD
